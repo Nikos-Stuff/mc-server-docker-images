@@ -1,6 +1,11 @@
 {
   "versions": [
     {
+      "minecraft": "26.4.1",
+      "java_package": "openjdk25-jre-headless",
+      "tag": "26.4.1"
+    },
+    {
       "minecraft": "26.4",
       "java_package": "openjdk25-jre-headless",
       "tag": "26.4"
